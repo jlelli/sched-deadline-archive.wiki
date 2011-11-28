@@ -1,8 +1,8 @@
 **Introduction**
 
-This is the implementation of a new scheduling class called SCHED_DEADLINE for the Linux kernel. The scheduling class implements the real-time scheduling algorithm called Earliest Deadline First (EDF), one of the most common real-time scheduling algorithms.
+This is the implementation of a new scheduling class called SCHED_DEADLINE for the Linux kernel. The scheduling class implements the real-time scheduling algorithm called Earliest Deadline First ([EDF](http://en.wikipedia.org/wiki/Earliest_deadline_first_scheduling)), one of the most common real-time scheduling algorithms.
 
-The project has been started by Evidence srl within the FP7 European project called ACTORS (now completed) the which the company was participating with, among the others, Ericsson AB, AKatech SA, Xilinx, and others (full list here).
+The project has been started by [Evidence srl](http://www.evidence.eu.com/) within the FP7 European project called [ACTORS](http://www.actors-project.eu/) (now completed) the which the company was participating with, among the others, [Ericsson AB](http://www.ericsson.com/), [AKatech SA](http://www.akatech.ch/), [Xilinx](http://www.xilinx.com/), and others (full list [here](http://www.actors-project.eu/index.php?page=partners)).
 
 Real-time scheduling techniques, such as EDF, allows for the possibility of analyzing the system and enforcing, either statically (off-line) or dynamically (on-line) determinism for the running tasks. We feel that this might be particularly beneficial for time-sensitive workloads, such as multimedia and/or control applications, where it may be important to be guaranteed that some timing requirements will be met under any circumstance.
 
