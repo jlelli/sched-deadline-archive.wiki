@@ -2,6 +2,7 @@
 **Cloning the kernel sources**
 
 * branch on top of the last PREEMT_RT version (currently 3.2-rc2-rt3)
+
 `git clone git://github.com/jlelli/sched-deadline.git`
 
 ## **Compilation Instructions**
