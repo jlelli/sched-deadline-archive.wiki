@@ -21,3 +21,7 @@ Finally, SCHED_DEADLINE also provides “temporal isolation”, meaning that the
 Each task is characterized by a “budget” (sched_runtime) and a “period” (sched_period, equal to its deadline). At any time, the system schedules the ready task(s) having the earliest deadline(s). During execution, the budget is decreased by an amount equal to the time executed. When a task’s budget reaches zero (i.e., the task executed for a time interval equal to its budget), the task is stopped until the time instant of its next deadline. At that point, the task is resumed, its budget is refilled and a new deadline is computed.
 
 This means that each task is guaranteed a share of processor time equal to sched_runtime/sched_period every sched_period. Of course, the sum of sched_runtime/sched_period of all tasks cannot be higher than the total bandwidth available in the system (usually equal to the number of CPUs), uniprocessor systems), otherwise deadlines cannot be guaranteed any longer.
+
+**Installation Instructions**
+
+Learn how to download, compile and install a SCHED_DEADLINE enabled kernel.
