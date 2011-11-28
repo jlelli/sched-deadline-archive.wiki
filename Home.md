@@ -24,4 +24,4 @@ This means that each task is guaranteed a share of processor time equal to sched
 
 **Installation Instructions**
 
-Learn how to download, compile and install a SCHED_DEADLINE enabled kernel.
+Learn how to [download, compile and install](https://github.com/jlelli/sched-deadline/wiki/Download,-compile-and-install) a SCHED_DEADLINE enabled kernel.
