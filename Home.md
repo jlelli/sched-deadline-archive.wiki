@@ -27,4 +27,5 @@ This means that each task is guaranteed a share of processor time equal to sched
 Learn how to [download, compile and install](https://github.com/jlelli/sched-deadline/wiki/Download,-compile-and-install) a SCHED_DEADLINE enabled kernel.
 
 **Additional infos**
-Check out how the project goes on, have a glance at the ChangeLog.
+
+Check out how the project goes on, have a glance at the [ChangeLog](https://github.com/jlelli/sched-deadline/wiki/ChangeLog).
