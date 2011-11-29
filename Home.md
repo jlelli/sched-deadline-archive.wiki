@@ -28,8 +28,7 @@ Learn how to [download, compile and install](https://github.com/jlelli/sched-dea
 
 **Additional infos**
 
-Subscribe to the [linux-dl](http://feanor.sssup.it/mailman/listinfo/linux-dl) mailing list. Join this list to keep up with the development process.  You can also subscribe sending an empty message to: [linux-dl-request [AT] retis.sssup.it](mailto:linux-dl-request@retis.sssup.it).
-
+Subscribe to the [linux-dl](http://feanor.sssup.it/mailman/listinfo/linux-dl) **mailing list**. Join this list to keep up with the development process.  You can also subscribe sending an empty message to: [linux-dl-request [AT] retis.sssup.it](mailto:linux-dl-request@retis.sssup.it).
 Anyway, the focus of this mailing list is not bound to SCHED_DEADLINE only, have you ever heard about the [IRMOS realtime scheduler](http://lwn.net/Articles/398470/) (new repos are [here](https://github.com/fchecconi/linux))?
 
 Check out how the project goes on, have a glance at the [ChangeLog](https://github.com/jlelli/sched-deadline/wiki/ChangeLog).
