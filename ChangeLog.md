@@ -1,3 +1,6 @@
+## **29/11/2011**
+* [linux-dl](http://feanor.sssup.it/mailman/listinfo/linux-dl) mailing list is up and running! 
+
 ## **28/11/2011**
 * first Wiki draft
 
