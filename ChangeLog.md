@@ -1,3 +1,6 @@
+## **10/12/2011**
+* Rebase to 3.2-rc4-rt6
+
 ## **29/11/2011**
 * [linux-dl](http://feanor.sssup.it/mailman/listinfo/linux-dl) mailing list is up and running! 
 
