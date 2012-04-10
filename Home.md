@@ -6,7 +6,7 @@ The project has been started by [Evidence srl](http://www.evidence.eu.com/) with
 
 Real-time scheduling techniques, such as EDF, allows for the possibility of analyzing the system and enforcing, either statically (off-line) or dynamically (on-line) determinism for the running tasks. We feel that this might be particularly beneficial for time-sensitive workloads, such as multimedia and/or control applications, where it may be important to be guaranteed that some timing requirements will be met under any circumstance.
 
-We feel that this prevents will improve the potentialities of Linux for many industrial contexts, including some of the ones addressed by the partners of the ACTORS project. Official information about SCHED_DEADLINE and the ACTORS project can be found at Evidence srl [SCHED_DEADLINE page](http://www.evidence.eu.com/content/view/313/390/).
+We feel that this prevents will improve the potentialities of Linux for many industrial contexts, including some of the ones addressed by the partners of the ACTORS project. Official information about SCHED_DEADLINE and the ACTORS project can be found at Evidence srl [SCHED_DEADLINE page](http://www.evidence.eu.com/sched_deadline.html).
 
 **Key Features**
 
