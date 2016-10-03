@@ -24,5 +24,8 @@
 * adding single CPUs affinities
 * schedutil (cpufreq) integration
 * DEADLINE and energy aware scheduling
+ * capacity awareness (asym topologies)
+ * full energy model
 * work conserving scheduler (soft-CBS)
 * self-suspending tasks (alternative CBS wakeup rule)
+* reclaiming by demotion to lower prio classes
