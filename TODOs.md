@@ -1,0 +1,28 @@
+# RFCs
+
+* CPU reclaiming for SCHED_DEADLINE (Luca Abeni): implements CPU reclaiming (using the GRUB algorithm) for SCHED_DEADLINE. This feature allows SCHED_DEADLINE tasks to consume more than their reserved runtime, up to a maximum fraction of the CPU time (so that other tasks are left some spare CPU time to execute), if this does not break the guarantees of other SCHED_DEADLINE tasks.
+ * v1 - https://lwn.net/Articles/671929/
+ * v2 - https://lwn.net/Articles/682222/
+
+# Known Issues
+
+* admission control vs cpuset/hotplug
+ * when hotplug events destroy root_domain information about admitted reservations
+* proper PI implementation
+ * fix deadline inheritance
+ * implement bandwidth inheritance (BWI)
+ * M-BWI
+
+# Missing features
+
+* group scheduling (cgroups)
+ * hierachical DEADLINE server for FIFO/RR
+* make SCHED_DEADLINE usable for unpriv users
+ * reclaim
+ * stochastic
+ * limits to avoid DoS
+* adding single CPUs affinities
+* schedutil (cpufreq) integration
+* DEADLINE and energy aware scheduling
+* work conserving scheduler (soft-CBS)
+* self-suspending tasks (alternative CBS wakeup rule)
