@@ -25,5 +25,3 @@ This means that each task is guaranteed a share of processor time equal to sched
 **Additional infos**
 
 Check out our [TODOs](https://github.com/jlelli/sched-deadline/wiki/TODOs) list.
-
-Check out how the project goes on, have a glance at the [ChangeLog](https://github.com/jlelli/sched-deadline/wiki/ChangeLog).
