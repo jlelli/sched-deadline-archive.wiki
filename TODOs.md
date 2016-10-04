@@ -26,6 +26,16 @@
 * DEADLINE and energy aware scheduling
  * capacity awareness (asym topologies)
  * full energy model
-* work conserving scheduler (soft-CBS)
+* work conserving scheduler (possible alternatives)
+ * soft-CBS
+ * reclaiming by demotion to lower prio classes
+ * GRUB (see RFCs above)
 * self-suspending tasks (alternative CBS wakeup rule)
-* reclaiming by demotion to lower prio classes
+
+# Testing
+
+* refine testing infrastructure (using [LISA](https://github.com/ARM-software/lisa))
+
+# RFD
+
+* behaviour of fork/clone
