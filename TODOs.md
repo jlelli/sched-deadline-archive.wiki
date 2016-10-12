@@ -7,7 +7,7 @@
 # Known Issues
 
 * admission control vs cpuset/hotplug
- * when hotplug events destroy root_domain information about admitted reservations
+ * when hotplug events destroy root_domain, information about admitted reservations
 * proper PI implementation
  * fix deadline inheritance
  * implement bandwidth inheritance (BWI)
@@ -17,6 +17,7 @@
 
 * group scheduling (cgroups)
  * hierachical DEADLINE server for FIFO/RR
+ * possibly CFS as well (more tricky)
 * make SCHED_DEADLINE usable for unpriv users
  * reclaim
  * stochastic
@@ -34,7 +35,7 @@
 
 # Testing
 
-* refine testing infrastructure (using [LISA](https://github.com/ARM-software/lisa))
+* refine testing infrastructure (using [LISA](https://github.com/ARM-software/lisa) ?)
 
 # RFD
 
