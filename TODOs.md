@@ -16,7 +16,7 @@
 # Missing features
 
 * group scheduling (cgroups)
- * hierachical DEADLINE server for FIFO/RR
+ * hierarchical DEADLINE server for FIFO/RR
  * possibly CFS as well (more tricky)
 * make SCHED_DEADLINE usable for unpriv users
  * reclaim
