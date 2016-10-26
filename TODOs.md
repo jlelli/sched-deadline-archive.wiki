@@ -3,6 +3,7 @@
 * CPU reclaiming for SCHED_DEADLINE (Luca Abeni): implements CPU reclaiming (using the GRUB algorithm) for SCHED_DEADLINE. This feature allows SCHED_DEADLINE tasks to consume more than their reserved runtime, up to a maximum fraction of the CPU time (so that other tasks are left some spare CPU time to execute), if this does not break the guarantees of other SCHED_DEADLINE tasks.
  * v1 - https://lwn.net/Articles/671929/
  * v2 - https://lwn.net/Articles/682222/
+ * v3 - https://lwn.net/Articles/704405/
 
 # Known Issues
 
